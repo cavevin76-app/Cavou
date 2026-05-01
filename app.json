@@ -10,7 +10,7 @@
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.lef69.caveavin",
+      "bundleIdentifier": "com.cavevin76.cavou",
       "infoPlist": {
         "NSCameraUsageDescription": "CAVOU utilise la caméra pour photographier les étiquettes de vos bouteilles.",
         "NSPhotoLibraryUsageDescription": "CAVOU accède à votre galerie pour importer des photos d'étiquettes.",
@@ -22,7 +22,7 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#0F0810"
       },
-      "package": "com.lef69.caveavin",
+      "package": "com.cavevin76.cavou",
       "softwareKeyboardLayoutMode": "pan",
       "permissions": [
         "android.permission.CAMERA",
