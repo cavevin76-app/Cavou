@@ -341,7 +341,7 @@ export default function ProfileScreen() {
           <Text style={s.deleteText}>Supprimer mon compte</Text>
         </TouchableOpacity>
 
-        <Text style={s.version}>CAVOU v2.0 · Flavien</Text>
+        <Text style={s.version}>CAVOU v2.0</Text>
 
         <View style={{ height: 40 }} />
       </ScrollView>
